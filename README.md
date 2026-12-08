@@ -2,6 +2,14 @@
 
 Počítadlo drinků s orientačním odhadem střízlivosti (Widmarkův model + křivka průběhu).
 
+## Ukázky aplikace
+
+### Hlavní obrazovka (Dnes)
+![Obrazovka Dnes](screenshots/dnes.png)
+
+### Katalog nápojů
+![Obrazovka Katalog](screenshots/katalog.png)
+
 ## Struktura projektu
 
 - `apps/react` — React + TypeScript + Vite + Zustand (MVVM frontend)
