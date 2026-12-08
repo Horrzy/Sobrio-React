@@ -1,0 +1,11 @@
+{
+  "name": "sobrio",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.18.0",
+  "scripts": {
+    "dev": "corepack pnpm -r --parallel dev",
+    "test": "corepack pnpm --filter @sobrio/server test",
+    "typecheck": "corepack pnpm -r typecheck"
+  }
+}

@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+*.log
+.env
+
+# Lokální databáze (seed se obnoví přes pnpm --filter @sobrio/server db:reset)
+packages/server/data/

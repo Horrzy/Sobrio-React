@@ -1,0 +1,25 @@
+{
+  "name": "@sobrio/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fastify/cors": "^11.4.0",
+    "@sobrio/shared": "workspace:*",
+    "better-sqlite3": "^13.0.3",
+    "fastify": "^5.12.7",
+    "zod": "^4.6.7"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "db:reset": "tsx src/db/reset.ts",
+    "test": "tsx --test src/domain/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
